@@ -17,5 +17,21 @@
   "devDependencies": {
     "jest": "^30.5.2",
     "zapier-platform-cli": "^19.3.0"
-  }
+  },
+  "homepage": "https://www.ktemia.com/integrations/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ktemiaa/zapier-ktemia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ktemiaa/zapier-ktemia/issues"
+  },
+  "keywords": [
+    "zapier",
+    "ktemia",
+    "travel api",
+    "flight prices",
+    "hotel prices",
+    "car rental"
+  ]
 }
