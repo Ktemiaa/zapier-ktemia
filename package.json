@@ -1,0 +1,21 @@
+{
+  "name": "zapier-ktemia",
+  "version": "1.0.0",
+  "description": "Ktemia for Zapier: live flight, hotel, and rental car prices from 100+ providers.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "jest --testTimeout 60000"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.3.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "zapier-platform-cli": "^19.3.0"
+  }
+}
