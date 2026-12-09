@@ -22,9 +22,15 @@ module.exports = {
     if (response.status >= 400) throw new z.errors.Error(`Ktemia returned HTTP ${response.status}.`, 'REQUEST_FAILED', response.status);
     return response.data;
   },
+  // "Pro plan, key 1a2b3c4d": the plan and the key's short fingerprint (not usable as a credential).
   connectionLabel: (z, bundle) => {
-    const data = bundle.inputData || {};
-    const plan = data.plan || (data.data && data.data.plan);
-    return plan ? `Ktemia (${plan} plan)` : 'Ktemia';
+    const raw = bundle.inputData || {};
+    const data = raw.data && typeof raw.data === 'object' ? raw.data : raw;
+    const plan = data.plan && typeof data.plan === 'object' ? data.plan.name : data.plan;
+    const fingerprint = data.key && data.key.fingerprint;
+    const parts = [];
+    if (plan) parts.push(`${String(plan).charAt(0).toUpperCase()}${String(plan).slice(1)} plan`);
+    if (fingerprint) parts.push(`key ${fingerprint}`);
+    return parts.join(', ');
   },
 };

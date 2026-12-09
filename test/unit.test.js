@@ -123,3 +123,18 @@ describe('the 30-second Zapier budget', () => {
     await expect(search.run(zz, 'flights', {}, Date.now() + 20000)).rejects.toThrow(/upgrade at/);
   });
 });
+
+describe('1.0.1 fixes', () => {
+  const auth = require('../authentication');
+  test('connection label uses plan and key fingerprint, not the app name', () => {
+    const label = auth.connectionLabel({}, { inputData: { success: true, data: { plan: { name: 'pro' }, key: { fingerprint: '1a2b3c4d' } } } });
+    expect(label).toBe('Pro plan, key 1a2b3c4d');
+    expect(label).not.toMatch(/Ktemia|object/);
+  });
+  test('a hotel with only a before-tax rate still gets a price', () => {
+    const body = { hotels: [{ id: '1', name: 'H', bestOption: { provider: 'Trip.com', price: { amount: 237, currency: 'USD', formatted: '$237' } } }] };
+    const out = format.page('hotels', body, 't');
+    expect(out.top_price).toBe(237);
+    expect(out.top_priceIncludesTax).toBe(false);
+  });
+});

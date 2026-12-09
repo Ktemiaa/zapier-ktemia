@@ -1,6 +1,6 @@
 {
   "name": "zapier-ktemia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ktemia for Zapier: live flight, hotel, and rental car prices from 100+ providers.",
   "main": "index.js",
   "license": "MIT",
