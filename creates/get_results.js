@@ -17,7 +17,7 @@ async function perform(z, bundle) {
 
 module.exports = {
   key: 'get_results',
-  noun: 'Results Page',
+  noun: 'Result',
   display: {
     label: 'Get Results',
     description: 'Reads a page of results for a search: the next page, or page 1 of a search that ran out of time.',

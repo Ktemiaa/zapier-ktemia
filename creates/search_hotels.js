@@ -30,7 +30,7 @@ async function perform(z, bundle) {
 
 module.exports = {
   key: 'search_hotels',
-  noun: 'Hotel Search',
+  noun: 'Hotel',
   display: {
     label: 'Search Hotels',
     description: 'Compares live hotel prices from booking sites for a place and dates.',

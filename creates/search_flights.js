@@ -36,7 +36,7 @@ async function perform(z, bundle) {
 
 module.exports = {
   key: 'search_flights',
-  noun: 'Flight Search',
+  noun: 'Flight',
   display: {
     label: 'Search Flights',
     description: 'Compares live fares from airlines and booking sites for a one-way or round-trip flight.',

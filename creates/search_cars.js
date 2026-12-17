@@ -26,7 +26,7 @@ async function perform(z, bundle) {
 
 module.exports = {
   key: 'search_cars',
-  noun: 'Car Rental Search',
+  noun: 'Rental Car',
   display: {
     label: 'Search Rental Cars',
     description: 'Compares live rental car prices from agencies and booking sites at a city or airport.',

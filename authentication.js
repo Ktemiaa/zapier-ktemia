@@ -10,7 +10,8 @@ module.exports = {
       label: 'API Key',
       type: 'password',
       required: true,
-      helpText: 'Create a key at [app.ktemia.com/api-keys](https://app.ktemia.com/api-keys). The Free plan includes 100 requests a month.',
+      helpText:
+        'To find your API key, log in to Ktemia and go to your [API Keys page](https://app.ktemia.com/api-keys), where you can create a new key. The Free plan includes 100 requests a month.',
     },
   ],
   // GET /key costs no quota.
